@@ -17,7 +17,7 @@ description: >
 
 # scrollcraft-stack
 
-A router over 24 free, openly licensed skills for building animated websites.
+A router over 25 free, openly licensed skills for building animated websites.
 The **workflow** comes from `scroll-craft`; the **scroll engines** and
 **animation recipes** come from the other skills. Read only what the current
 step needs.
