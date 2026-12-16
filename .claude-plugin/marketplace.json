@@ -1,0 +1,19 @@
+{
+  "name": "scrollcraft-stack",
+  "description": "Combined free scroll-driven website skills (MIT components + optional upstream fetch).",
+  "owner": {
+    "name": "luckydroid1"
+  },
+  "plugins": [
+    {
+      "name": "scrollcraft-stack",
+      "source": "./plugins/scrollcraft-stack",
+      "description": "Combined free skill stack for scroll-driven websites.",
+      "version": "1.0.0",
+      "author": {
+        "name": "luckydroid1"
+      },
+      "license": "MIT"
+    }
+  ]
+}
